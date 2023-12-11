@@ -1,4 +1,8 @@
-# Backend Schema 
+# Explanation 
+
+At the root level, users' unique UDs are stored as a key. Bound to each key is a user object with the following members: `email`, `friend_requests`, `items`, `name`, and `roomates`. The `friend_requests` and `roomates` are both arrays to user unique IDs(UUIDs) where `friend_requests` represents the user's incoming friend requests and `roomates` represents established friendships. Items is a json object wherein each key is the name of the item and value is a JSON object with the following fields: 
+
+# JSON
 
 
     {  
