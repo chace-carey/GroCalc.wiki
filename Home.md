@@ -3,7 +3,7 @@
 GroCalc allows its users to add their roommates and collaboratively split their grocery bill, car expenses, or event contributions. It saves time with its efficiency, money with its accuracy, and hassle with its convenience. 
 
 ## Resources
-* Stack interaction diagram 
+* Stack interaction diagram
 * Database schema
 * Screens
   * Welcome 
