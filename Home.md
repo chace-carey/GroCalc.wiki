@@ -4,7 +4,7 @@ GroCalc allows its users to add their roommates and collaboratively split their 
 
 ## Resources
 * Stack interaction diagram
-* Database schema
+* [Database Schema](https://github.com/chace-carey/GroCalc/wiki/Backend-Schema)
 * Screens
   * Welcome 
   * Sign In 
