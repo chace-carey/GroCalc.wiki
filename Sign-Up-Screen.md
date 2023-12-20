@@ -4,4 +4,4 @@
 
 ## Code 
 
-![Sign Up Screen Code](https://i.imgur.com/xuDwtEa.png)
+![Sign Up Screen Code](https://i.imgur.com/uD3WISN.png)
