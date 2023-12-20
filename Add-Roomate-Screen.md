@@ -6,7 +6,7 @@
 
 ![Add Roomate Screen Code](https://i.imgur.com/8BfL1Bn.png)
 
-## addFriend function 
+### addFriend function 
 
 ![addFriend function ](https://i.imgur.com/9wFGTiF.png)
 
