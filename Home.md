@@ -7,7 +7,7 @@ GroCalc allows its users to add their roommates and collaboratively split their 
 * [Database Schema](https://github.com/chace-carey/GroCalc/wiki/Backend-Schema)
 * Screens
   * [Welcome](https://github.com/chace-carey/GroCalc/wiki/Welcome-Screen) 
-  * Sign In 
+  * [Sign In](https://github.com/chace-carey/GroCalc/wiki/Sign-In-Screen) 
   * Sign Up
   * Choose Display Name 
   * Add Roomate
